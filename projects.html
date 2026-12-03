@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงาน | จิรพัฒน์ ดีมากมี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body data-page="projects.html" class="font-sans text-mint-900 bg-mint-50 antialiased">
+<div id="navbar"></div>
+<main class="max-w-6xl mx-auto px-4 pt-12">
+  <h1 class="text-3xl md:text-4xl font-bold">ผลงานและโครงงาน</h1>
+  <div class="flex flex-wrap gap-2 mt-6 mb-8" role="group" aria-label="กรองหมวดหมู่">
+    <button data-filter="all" aria-pressed="true" class="px-5 py-2 rounded-full text-sm font-medium border border-mint-200 bg-mint-500 text-white">ทั้งหมด</button>
+    <button data-filter="academic" aria-pressed="false" class="px-5 py-2 rounded-full text-sm font-medium border border-mint-200 bg-white text-mint-800">วิชาการ</button>
+    <button data-filter="creative" aria-pressed="false" class="px-5 py-2 rounded-full text-sm font-medium border border-mint-200 bg-white text-mint-800">กิจกรรม/สร้างสรรค์</button>
+  </div>
+  <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <article data-cat="academic" data-title="ศึกษาวัฒนธรรมญี่ปุ่นผ่านเทศกาลท้องถิ่น" class="bg-white rounded-2xl overflow-hidden border border-mint-100 flex flex-col">
+      <!-- เปลี่ยนเป็นรูปปกผลงานชิ้นที่ 1: images/project-1.jpg -->
+      <img src="https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=800&q=80" alt="ผลงานวัฒนธรรมญี่ปุ่น" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-mint-700 bg-mint-100 rounded-full px-3 py-1 self-start">วิชาการ</span>
+        <h3 class="font-bold mt-3">ศึกษาวัฒนธรรมญี่ปุ่นผ่านเทศกาลท้องถิ่น</h3>
+        <p class="text-sm text-mint-700 mt-2 flex-1">เปรียบเทียบเทศกาลญี่ปุ่นกับประเพณีไทย</p>
+        <button data-open-modal class="mt-4 px-4 py-2 rounded-full bg-mint-500 text-white text-sm font-medium hover:bg-mint-600 transition">ดูรายละเอียด</button>
+        <div class="detail hidden"><p>โครงงานวิชาการวิชาภาษาญี่ปุ่น ศึกษาเทศกาล 6 งาน เช่น ทานาบาตะและโอบ้ง เปรียบเทียบความเชื่อและพิธีกรรมกับประเพณีไทย โดยสัมภาษณ์ครูชาวญี่ปุ่นและทำรายงาน 30 หน้า ได้คะแนนเต็ม</p></div>
+      </div>
+    </article>
+    <article data-cat="academic" data-title="ผลของการจดโน้ตด้วยมือต่อการจำคำศัพท์" class="bg-white rounded-2xl overflow-hidden border border-mint-100 flex flex-col">
+      <!-- เปลี่ยนเป็นรูปปกผลงานชิ้นที่ 2: images/project-2.jpg -->
+      <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="ผลงานงานวิจัยการจดโน้ต" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-mint-700 bg-mint-100 rounded-full px-3 py-1 self-start">วิชาการ</span>
+        <h3 class="font-bold mt-3">ผลของการจดโน้ตด้วยมือต่อการจำคำศัพท์</h3>
+        <p class="text-sm text-mint-700 mt-2 flex-1">งานวิจัยเล็กในชั้นเรียนกับเพื่อน 40 คน</p>
+        <button data-open-modal class="mt-4 px-4 py-2 rounded-full bg-mint-500 text-white text-sm font-medium hover:bg-mint-600 transition">ดูรายละเอียด</button>
+        <div class="detail hidden"><p>ทดลองให้เพื่อนสองกลุ่มจำคำศัพท์ภาษาญี่ปุ่น กลุ่มหนึ่งจดด้วยมือ อีกกลุ่มพิมพ์ แล้ววัดผลหลัง 1 สัปดาห์ นำเสนอผลในงานวันวิชาการของโรงเรียน</p></div>
+      </div>
+    </article>
+    <article data-cat="academic" data-title="รวมเรื่องสั้นแปลไทย-ญี่ปุ่น" class="bg-white rounded-2xl overflow-hidden border border-mint-100 flex flex-col">
+      <!-- เปลี่ยนเป็นรูปปกผลงานชิ้นที่ 3: images/project-3.jpg -->
+      <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80" alt="ผลงานแปลเรื่องสั้น" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-mint-700 bg-mint-100 rounded-full px-3 py-1 self-start">วิชาการ</span>
+        <h3 class="font-bold mt-3">รวมเรื่องสั้นแปลไทย-ญี่ปุ่น</h3>
+        <p class="text-sm text-mint-700 mt-2 flex-1">แปลเรื่องสั้น 5 เรื่อง พร้อมอธิบายศัพท์</p>
+        <button data-open-modal class="mt-4 px-4 py-2 rounded-full bg-mint-500 text-white text-sm font-medium hover:bg-mint-600 transition">ดูรายละเอียด</button>
+        <div class="detail hidden"><p>แปลเรื่องสั้นสำหรับผู้เรียนระดับต้น เพิ่มคำอธิบายไวยากรณ์และบริบททางวัฒนธรรมท้ายเรื่อง จัดทำเป็นหนังสือ PDF แจกเพื่อนในชมรมภาษา</p></div>
+      </div>
+    </article>
+    <article data-cat="creative" data-title="จิตอาสาสอนภาษาญี่ปุ่นให้น้อง" class="bg-white rounded-2xl overflow-hidden border border-mint-100 flex flex-col">
+      <!-- เปลี่ยนเป็นรูปปกผลงานชิ้นที่ 4: images/project-4.jpg -->
+      <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="ผลงานจิตอาสา" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-mint-700 bg-mint-100 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="font-bold mt-3">จิตอาสาสอนภาษาญี่ปุ่นให้น้อง</h3>
+        <p class="text-sm text-mint-700 mt-2 flex-1">สอนนักเรียนชั้นประถม 20 คน</p>
+        <button data-open-modal class="mt-4 px-4 py-2 rounded-full bg-mint-500 text-white text-sm font-medium hover:bg-mint-600 transition">ดูรายละเอียด</button>
+        <div class="detail hidden"><p>ออกแบบบทเรียนเบื้องต้น เช่น การทักทายและตัวเลข สอนผ่านเกมและบัตรคำ ตลอด 4 สัปดาห์ โดยร่วมกับชมรมจิตอาสาของโรงเรียน</p></div>
+      </div>
+    </article>
+    <article data-cat="creative" data-title="นิทรรศการ Japan Week" class="bg-white rounded-2xl overflow-hidden border border-mint-100 flex flex-col">
+      <!-- เปลี่ยนเป็นรูปปกผลงานชิ้นที่ 5: images/project-5.jpg -->
+      <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=800&q=80" alt="ผลงาน Japan Week" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-mint-700 bg-mint-100 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="font-bold mt-3">นิทรรศการ Japan Week</h3>
+        <p class="text-sm text-mint-700 mt-2 flex-1">จัดบูธวัฒนธรรมญี่ปุ่นในโรงเรียน</p>
+        <button data-open-modal class="mt-4 px-4 py-2 rounded-full bg-mint-500 text-white text-sm font-medium hover:bg-mint-600 transition">ดูรายละเอียด</button>
+        <div class="detail hidden"><p>เป็นหัวหน้าทีมจัดบูธ 15 คน ทำกิจกรรมเขียนพู่กันและพับกระดาษโอริกามิ มีผู้เข้าร่วมกว่า 300 คนใน 2 วัน</p></div>
+      </div>
+    </article>
+    <article data-cat="creative" data-title="เพจแนะนำคำศัพท์ภาษาญี่ปุ่นรายวัน" class="bg-white rounded-2xl overflow-hidden border border-mint-100 flex flex-col">
+      <!-- เปลี่ยนเป็นรูปปกผลงานชิ้นที่ 6: images/project-6.jpg -->
+      <img src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=800&q=80" alt="ผลงานเพจคำศัพท์" class="w-full aspect-video object-cover">
+      <div class="p-5 flex flex-col flex-1">
+        <span class="text-xs font-medium text-mint-700 bg-mint-100 rounded-full px-3 py-1 self-start">กิจกรรม/สร้างสรรค์</span>
+        <h3 class="font-bold mt-3">เพจแนะนำคำศัพท์ภาษาญี่ปุ่นรายวัน</h3>
+        <p class="text-sm text-mint-700 mt-2 flex-1">ทำคอนเทนต์สั้นบน Instagram</p>
+        <button data-open-modal class="mt-4 px-4 py-2 rounded-full bg-mint-500 text-white text-sm font-medium hover:bg-mint-600 transition">ดูรายละเอียด</button>
+        <div class="detail hidden"><p>ออกแบบภาพและเขียนคำอธิบายคำศัพท์ทุกวันนาน 6 เดือน มีผู้ติดตาม 1,200 คน และเรียนรู้การวางแผนคอนเทนต์ด้วย Canva</p></div>
+      </div>
+    </article>
+  </div>
+</main>
+
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[90vh] overflow-y-auto relative">
+    <button data-close class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-mint-900 text-xl shadow" aria-label="ปิด">×</button>
+    <!-- รูปใน Modal ใช้รูปเดียวกับการ์ดอัตโนมัติ (เปลี่ยนที่การ์ดเท่านั้น) -->
+    <img id="mImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-2xl">
+    <div class="p-6"><h2 id="mTitle" class="text-2xl font-bold"></h2><div id="mDetail" class="mt-3 leading-relaxed text-mint-800"></div></div>
+  </div>
+</div>
+<div id="footer"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
